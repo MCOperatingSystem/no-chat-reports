@@ -1,0 +1,9 @@
+{
+	"required": true,
+	"package": "net.kinggregv.ncr.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": ["ServerPlayerMixin", "DedicatedServerMixin"],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

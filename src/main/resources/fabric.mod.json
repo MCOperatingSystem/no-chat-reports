@@ -1,0 +1,34 @@
+{
+	"schemaVersion": 1,
+	"id": "ncr",
+	"version": "${version}",
+	"name": "No Chat Reports (MC OS)",
+	"description": "Keeps your chat from being reported to Mojang: your messages aren't signed, and on a server with the mod nobody's are.",
+	"authors": ["Kinggregv2"],
+	"contact": {
+		"sources": "https://github.com/MCOperatingSystem/no-chat-reports"
+	},
+	"license": "GPL-3.0-or-later",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["net.kinggregv.ncr.Ncr"],
+		"client": ["net.kinggregv.ncr.client.NcrClient"],
+		"modmenu": ["net.kinggregv.ncr.compat.ModMenuIntegration"]
+	},
+	"mixins": [
+		"ncr.mixins.json",
+		{"config": "ncr.client.mixins.json", "environment": "client"}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "${minecraft}",
+		"java": ">=${java}",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"modmenu": "*"
+	},
+	"conflicts": {
+		"nochatreports": "*"
+	}
+}
