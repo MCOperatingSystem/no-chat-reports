@@ -1,0 +1,14 @@
+{
+	"ncr.title": "No Chat Reports",
+	"ncr.option.stripSignatures": "Don't sign my chat",
+	"ncr.option.hideInsecureToast": "Hide \"chat can't be verified\" popup",
+	"ncr.option.serverStripsChat": "My server: make everyone's chat unreportable",
+	"ncr.signedServers": "Servers where you allowed signing: %s",
+	"ncr.forgetServers": "Forget those servers",
+	"ncr.explain": "Signed chat can be reported to Mojang and get your account banned from all servers. With this mod your messages aren't signed. A server running this mod also sends everyone's chat unsigned.",
+	"ncr.warn.title": "This server wants signed chat",
+	"ncr.warn.message": "%s only allows signed chat, which anyone can report to Mojang. Your message wasn't sent. Sign your chat on this server from now on?",
+	"ncr.warn.yes": "Sign chat here",
+	"ncr.warn.no": "Don't send",
+	"ncr.wait": "Getting your chat key from Mojang, send it again in a moment."
+}

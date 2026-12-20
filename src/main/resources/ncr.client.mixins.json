@@ -1,0 +1,9 @@
+{
+	"required": true,
+	"package": "net.kinggregv.ncr.client.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"client": ["ClientPacketListenerMixin", "ClientPacketListenerAccessor", "ClientCommonPacketListenerAccessor"],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
